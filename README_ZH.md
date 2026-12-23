@@ -15,6 +15,7 @@ LLM 驱动的多市场因子生成与研究平台
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F766E)](LICENSE)
 
 [平台功能](#平台功能) · [支持市场](#支持市场) · [快速部署](#快速部署) · [代码结构](#代码结构) · [托管应用](#公开草稿版与托管应用) · [English guide](factorforge/PLATFORM.md)
 
@@ -211,3 +212,9 @@ npm run build
 ## 项目基础
 
 FactorForge 基于 QuantaAlpha 代码扩展，保留其 Python 包名和原作者元数据，并使用 Qlib、FastAPI、React、LightGBM 等组件。底层框架文档见 [`factorforge/QUANTAALPHA_EN.md`](factorforge/QUANTAALPHA_EN.md)。
+
+## 许可证
+
+FactorForge 以 [MIT 许可证](LICENSE)发布。来自其他项目的代码沿用各自的许可证，见[第三方声明](factorforge/THIRD_PARTY_NOTICES.md)。
+
+许可证只涵盖代码和文档，不授予任何行情数据的使用权：加载的每个数据集都需要你自己的授权。

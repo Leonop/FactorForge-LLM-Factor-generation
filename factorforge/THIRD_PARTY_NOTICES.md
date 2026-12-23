@@ -9,7 +9,7 @@ Parts of the code in this directory, including the `quantaalpha` Python package,
 
 QuantaAlpha declares the MIT License through the license badge in its README and the `License :: OSI Approved :: MIT License` classifier in its `pyproject.toml`. Its repository does not contain a LICENSE file or a copyright line. The copyright line below is therefore written here to attribute the work to its authors; it is not wording taken from QuantaAlpha.
 
-This notice covers only the code that comes from QuantaAlpha. It does not grant a license to FactorForge's own additions and modifications.
+This notice covers only the code that comes from QuantaAlpha. FactorForge's own additions and modifications are released under the MIT License in the `LICENSE` file at the top of this repository.
 
 ```text
 MIT License

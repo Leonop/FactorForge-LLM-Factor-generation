@@ -13,6 +13,7 @@ Generate, evaluate and organize investment factors across **US equities, China A
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F766E)](LICENSE)
 
 [Results](#factor-results-example) · [Features](#features) · [Markets](#markets) · [Quick start](#quick-start) · [Project structure](#project-structure) · [Hosted app](#public-draft-and-hosted-app)
 
@@ -203,3 +204,9 @@ Existing tests cover parts of scoring and cache cleanup. They do not replace mar
 ## Foundations
 
 FactorForge extends QuantaAlpha and preserves its package name and original author metadata. It uses Qlib, FastAPI, React and LightGBM, among other components. See the [inherited framework documentation](factorforge/QUANTAALPHA_EN.md) for the underlying project.
+
+## Licence
+
+FactorForge is released under the [MIT License](LICENSE). Code that comes from other projects keeps its own licence: see the [third-party notices](factorforge/THIRD_PARTY_NOTICES.md).
+
+The licence covers code and documentation only. It grants no right to any market data: you need your own licence for every dataset you load.
