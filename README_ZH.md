@@ -16,9 +16,11 @@ LLM 驱动的多市场因子生成与研究平台
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
 
-[平台功能](#平台功能) · [支持市场](#支持市场) · [快速部署](#快速部署) · [代码结构](#代码结构) · [English guide](factorforge/PLATFORM.md)
+[平台功能](#平台功能) · [支持市场](#支持市场) · [快速部署](#快速部署) · [代码结构](#代码结构) · [托管应用](#公开草稿版与托管应用) · [English guide](factorforge/PLATFORM.md)
 
 </div>
+
+> **项目状态（2026 年 12 月）。** 本仓库是 FactorForge 的公开草稿版。你可以自行安装，并用自己的数据和 LLM 接口运行下文介绍的功能。研究引擎的后续开发不再在此发布：它转入私有仓库，并将通过托管应用提供。详见[公开草稿版与托管应用](#公开草稿版与托管应用)。
 
 ![FactorForge platform overview: multi-market factor research and expanding-window backtesting](docs/assets/factorforge-overview.png)
 
@@ -57,6 +59,17 @@ flowchart LR
     F --> G[相关性筛选与组合建模]
     G --> H[Expanding Window 样本外回测]
 ```
+
+## 公开草稿版与托管应用
+
+| | 公开草稿版（本仓库） | 托管应用 |
+|---|---|---|
+| 版本 | 截至 2026 年 12 月的代码 | 当前版本 |
+| 使用方式 | 在自己的机器上安装，使用自己的行情数据和 LLM 接口 | 浏览器访问 |
+| 源代码 | 公开，见本仓库 | 不公开 |
+| 状态 | 现已可用 | 筹备中 |
+
+托管应用由作者运行。上线后会在此公布地址。
 
 ## 平台功能
 
@@ -109,7 +122,7 @@ A 股可配置剔除当期 ST、上市不足指定交易日的新股，以及创
 ### 1. 获取代码并安装 Python 依赖
 
 ```bash
-git clone https://github.com/Haoyu-tech/FactorForge-LLM-Factor-generation.git
+git clone https://github.com/Leonop/FactorForge-LLM-Factor-generation.git
 cd FactorForge-LLM-Factor-generation/factorforge
 
 python3.10 -m venv .venv

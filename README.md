@@ -14,9 +14,11 @@ Generate, evaluate and organize investment factors across **US equities, China A
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
 
-[Results](#factor-results-example) · [Features](#features) · [Markets](#markets) · [Quick start](#quick-start) · [Project structure](#project-structure)
+[Results](#factor-results-example) · [Features](#features) · [Markets](#markets) · [Quick start](#quick-start) · [Project structure](#project-structure) · [Hosted app](#public-draft-and-hosted-app)
 
 </div>
+
+> **Status (December 2026).** This repository is the public draft of FactorForge. You can install it and run the features described below with your own data and LLM access. New work on the research engine is no longer published here: it continues in a private repository and will be offered through a hosted app. See [Public draft and hosted app](#public-draft-and-hosted-app).
 
 ![FactorForge platform overview](docs/assets/factorforge-overview.png)
 
@@ -51,6 +53,17 @@ flowchart LR
     F --> G[Correlation filtering and modeling]
     G --> H[Expanding-window backtest]
 ```
+
+## Public draft and hosted app
+
+| | Public draft (this repository) | Hosted app |
+|---|---|---|
+| Version | The code as of December 2026 | The current version |
+| How to use it | Install it on your own machine, with your own market data and LLM access | In a browser |
+| Source code | Public, in this repository | Not public |
+| Status | Available now | In preparation |
+
+The hosted app is run by the authors. Its address will be posted here when it opens.
 
 ## Features
 
@@ -103,7 +116,7 @@ These are declared requirements, not a claim that every newer runtime has been t
 ### 1. Install the Python environment
 
 ```bash
-git clone https://github.com/Haoyu-tech/FactorForge-LLM-Factor-generation.git
+git clone https://github.com/Leonop/FactorForge-LLM-Factor-generation.git
 cd FactorForge-LLM-Factor-generation/factorforge
 python3.10 -m venv .venv
 source .venv/bin/activate
