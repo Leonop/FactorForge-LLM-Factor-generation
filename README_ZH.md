@@ -17,7 +17,7 @@ LLM 驱动的多市场因子生成与研究平台
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E)](LICENSE)
 
-[平台功能](#平台功能) · [支持市场](#支持市场) · [快速部署](#快速部署) · [代码结构](#代码结构) · [托管应用](#公开草稿版与托管应用) · [English guide](factorforge/PLATFORM.md)
+[项目主页](https://factorforge.zicheng-leo.workers.dev) · [平台功能](#平台功能) · [支持市场](#支持市场) · [快速部署](#快速部署) · [代码结构](#代码结构) · [托管应用](#公开草稿版与托管应用) · [English guide](factorforge/PLATFORM.md)
 
 </div>
 
@@ -70,7 +70,7 @@ flowchart LR
 | 源代码 | 公开，见本仓库 | 不公开 |
 | 状态 | 现已可用 | 筹备中 |
 
-托管应用由作者运行。上线后会在此公布地址。
+项目主页：[factorforge.zicheng-leo.workers.dev](https://factorforge.zicheng-leo.workers.dev)。托管应用由作者运行。上线后会在此公布地址。
 
 ## 平台功能
 

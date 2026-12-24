@@ -15,7 +15,7 @@ Generate, evaluate and organize investment factors across **US equities, China A
 ![Markets](https://img.shields.io/badge/Markets-US%20%7C%20CN%20%7C%20Crypto-0F766E)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E)](LICENSE)
 
-[Results](#factor-results-example) · [Features](#features) · [Markets](#markets) · [Quick start](#quick-start) · [Project structure](#project-structure) · [Hosted app](#public-draft-and-hosted-app)
+[Project page](https://factorforge.zicheng-leo.workers.dev) · [Results](#factor-results-example) · [Features](#features) · [Markets](#markets) · [Quick start](#quick-start) · [Project structure](#project-structure) · [Hosted app](#public-draft-and-hosted-app)
 
 </div>
 
@@ -64,7 +64,7 @@ flowchart LR
 | Source code | Public, in this repository | Not public |
 | Status | Available now | In preparation |
 
-The hosted app is run by the authors. Its address will be posted here when it opens.
+The project page is [factorforge.zicheng-leo.workers.dev](https://factorforge.zicheng-leo.workers.dev). The hosted app is run by the authors. Its address will be posted here when it opens.
 
 ## Features
 
